@@ -297,10 +297,7 @@ export type Referrals = {
         {
           "name": "tier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "appAuthority",
@@ -492,10 +489,7 @@ export type Referrals = {
         {
           "name": "tier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "subscriber",
@@ -1051,10 +1045,7 @@ export const IDL: Referrals = {
         {
           "name": "tier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "appAuthority",
@@ -1246,10 +1237,7 @@ export const IDL: Referrals = {
         {
           "name": "tier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "subscriber",

@@ -53,6 +53,8 @@ pub fn complete_payment<'info>(ctx: Context<'_, '_, '_, 'info, CompletePayment<'
         // if callback exists, call callback ix
         if let Some(callback_ix) = &app.callback {
 
+            ctx.accounts["subscription"];
+
             // build instruction
             let dynamic_accounts_meta = vec![
                 AccountMeta::new_readonly(ctx.accounts.subscription.key(), false),

@@ -2,8 +2,8 @@ use anchor_lang::{
     prelude::*,
     solana_program::{
         instruction::{AccountMeta, Instruction},
-        pubkey::Pubkey
-    }
+        pubkey::Pubkey,
+    },
 };
 
 // define callback struct
@@ -14,7 +14,7 @@ pub struct Callback {
     //pub ix_data: Vec<u8>,
     pub ix_data: Option<u8>,
     // only for Anchor programs
-    pub ix_name: Option<String>
+    pub ix_name: Option<String>,
 }
 
 #[zero_copy]
@@ -49,7 +49,7 @@ impl Callback {
         Instruction {
             program_id: self.program_id,
             data: ix_data,
-            accounts: accounts_meta_vec
+            accounts: accounts_meta_vec,
         }
     }
 
@@ -64,19 +64,28 @@ impl Callback {
         sighash
     }
 
-    pub fn add_account_meta_borsh_vec(&self, mut accounts_meta_vec: Vec<AccountMeta>, accounts_meta_borsh: &Vec<AccountMetaBorsh>) -> Vec<AccountMeta> {
+    pub fn add_account_meta_borsh_vec(
+        &self,
+        mut accounts_meta_vec: Vec<AccountMeta>,
+        accounts_meta_borsh: &Vec<AccountMetaBorsh>,
+    ) -> Vec<AccountMeta> {
         for account in accounts_meta_borsh {
             if account.is_writable {
                 accounts_meta_vec.push(AccountMeta::new(account.pubkey, account.is_signer));
             } else {
-                accounts_meta_vec.push(AccountMeta::new_readonly(account.pubkey, account.is_signer));
+                accounts_meta_vec
+                    .push(AccountMeta::new_readonly(account.pubkey, account.is_signer));
             }
         }
 
         accounts_meta_vec
     }
 
-    pub fn add_dynamic_account_meta(&self, mut accounts_meta_vec: Vec<AccountMeta>, dynamic_accounts: &Vec<AccountMeta>) -> Vec<AccountMeta> {
+    pub fn add_dynamic_account_meta(
+        &self,
+        mut accounts_meta_vec: Vec<AccountMeta>,
+        dynamic_accounts: &Vec<AccountMeta>,
+    ) -> Vec<AccountMeta> {
         for account in dynamic_accounts {
             accounts_meta_vec.push(account.clone())
         }

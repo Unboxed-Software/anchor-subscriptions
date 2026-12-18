@@ -81,10 +81,7 @@ export type Plege = {
                 "path": "auth"
               }
             ]
-          },
-          "relations": [
-            "auth"
-          ]
+          }
         },
         {
           "name": "mint",
@@ -194,10 +191,7 @@ export type Plege = {
         {
           "name": "tier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "subscription",
@@ -345,10 +339,7 @@ export type Plege = {
         {
           "name": "subscription",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "tier"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
@@ -358,10 +349,7 @@ export type Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "destination",
@@ -392,18 +380,12 @@ export type Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "auth"
-          ]
+          "isSigner": false
         },
         {
           "name": "auth",
@@ -424,18 +406,12 @@ export type Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "auth"
-          ]
+          "isSigner": false
         },
         {
           "name": "auth",
@@ -456,18 +432,12 @@ export type Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "auth"
-          ]
+          "isSigner": false
         },
         {
           "name": "auth",
@@ -493,18 +463,12 @@ export type Plege = {
         {
           "name": "oldTier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "newTier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "subscription",
@@ -529,10 +493,7 @@ export type Plege = {
                 "path": "subscriber"
               }
             ]
-          },
-          "relations": [
-            "subscriber"
-          ]
+          }
         },
         {
           "name": "subscriber",
@@ -757,6 +718,14 @@ export type Plege = {
             "type": {
               "vec": {
                 "defined": "AccountMetaBorsh"
+              }
+            }
+          },
+          {
+            "name": "dynamicAccounts",
+            "type": {
+              "vec": {
+                "defined": "(bool,bool)"
               }
             }
           },
@@ -920,10 +889,7 @@ export const IDL: Plege = {
                 "path": "auth"
               }
             ]
-          },
-          "relations": [
-            "auth"
-          ]
+          }
         },
         {
           "name": "mint",
@@ -1033,10 +999,7 @@ export const IDL: Plege = {
         {
           "name": "tier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "subscription",
@@ -1184,10 +1147,7 @@ export const IDL: Plege = {
         {
           "name": "subscription",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "tier"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
@@ -1197,10 +1157,7 @@ export const IDL: Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "destination",
@@ -1231,18 +1188,12 @@ export const IDL: Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "auth"
-          ]
+          "isSigner": false
         },
         {
           "name": "auth",
@@ -1263,18 +1214,12 @@ export const IDL: Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "auth"
-          ]
+          "isSigner": false
         },
         {
           "name": "auth",
@@ -1295,18 +1240,12 @@ export const IDL: Plege = {
         {
           "name": "tier",
           "isMut": true,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "app",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "auth"
-          ]
+          "isSigner": false
         },
         {
           "name": "auth",
@@ -1332,18 +1271,12 @@ export const IDL: Plege = {
         {
           "name": "oldTier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "newTier",
           "isMut": false,
-          "isSigner": false,
-          "relations": [
-            "app"
-          ]
+          "isSigner": false
         },
         {
           "name": "subscription",
@@ -1368,10 +1301,7 @@ export const IDL: Plege = {
                 "path": "subscriber"
               }
             ]
-          },
-          "relations": [
-            "subscriber"
-          ]
+          }
         },
         {
           "name": "subscriber",
@@ -1596,6 +1526,14 @@ export const IDL: Plege = {
             "type": {
               "vec": {
                 "defined": "AccountMetaBorsh"
+              }
+            }
+          },
+          {
+            "name": "dynamicAccounts",
+            "type": {
+              "vec": {
+                "defined": "(bool,bool)"
               }
             }
           },
